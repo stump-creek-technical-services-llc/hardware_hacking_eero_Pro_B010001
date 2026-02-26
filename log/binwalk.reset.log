@@ -1,0 +1,13 @@
+
+                                                  /Volumes/git/git/hardware_hacking/devices/eero_Pro_B010001/mtd/extractions/eero_pro_b010001.reset.bin
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+DECIMAL                            HEXADECIMAL                        DESCRIPTION
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+0                                  0x0                                ELF binary, 32-bit executable, ARM for System-V (Unix), little endian
+393216                             0x60000                            ELF binary, 32-bit executable, ARM for System-V (Unix), little endian
+983040                             0xF0000                            ELF binary, 32-bit shared object, ARM for System-V (Unix), little endian
+1422840                            0x15B5F8                           CRC32 polynomial table, little endian
+1424624                            0x15BCF0                           CRC32 polynomial table, little endian
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Analyzed 1 file for 85 file signatures (187 magic patterns) in 50.0 milliseconds

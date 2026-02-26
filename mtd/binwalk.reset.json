@@ -1,0 +1,119 @@
+[
+{
+  "Analysis": {
+    "file_path": "/Volumes/git/git/hardware_hacking/devices/eero_Pro_B010001/mtd/extractions/eero_pro_b010001.reset.bin",
+    "file_map": [
+      {
+        "offset": 0,
+        "id": "3fbfa758-8a1f-4268-9a9f-041a05845983",
+        "size": 393216,
+        "name": "elf",
+        "confidence": 128,
+        "description": "ELF binary, 32-bit executable, ARM for System-V (Unix), little endian",
+        "always_display": false,
+        "extraction_declined": false
+      },
+      {
+        "offset": 393216,
+        "id": "513393d6-2cb6-463f-87b4-898b8f549e69",
+        "size": 589824,
+        "name": "elf",
+        "confidence": 128,
+        "description": "ELF binary, 32-bit executable, ARM for System-V (Unix), little endian",
+        "always_display": false,
+        "extraction_declined": false
+      },
+      {
+        "offset": 983040,
+        "id": "457edfb6-9cdc-4b2d-a64e-051140404e75",
+        "size": 7405568,
+        "name": "elf",
+        "confidence": 128,
+        "description": "ELF binary, 32-bit shared object, ARM for System-V (Unix), little endian",
+        "always_display": false,
+        "extraction_declined": false
+      },
+      {
+        "offset": 1422840,
+        "id": "c5090c08-8b9a-4072-9a04-d44eb1647a03",
+        "size": 16,
+        "name": "crc32",
+        "confidence": 0,
+        "description": "CRC32 polynomial table, little endian",
+        "always_display": false,
+        "extraction_declined": false
+      },
+      {
+        "offset": 1424624,
+        "id": "2c935ccd-7657-472a-9ceb-64966ca5a218",
+        "size": 16,
+        "name": "crc32",
+        "confidence": 0,
+        "description": "CRC32 polynomial table, little endian",
+        "always_display": false,
+        "extraction_declined": false
+      }
+    ],
+    "extractions": {}
+  }
+}
+],
+{
+  "Analysis": {
+    "file_path": "/Volumes/git/git/hardware_hacking/devices/eero_Pro_B010001/mtd/extractions/eero_pro_b010001.reset.bin",
+    "file_map": [
+      {
+        "offset": 0,
+        "id": "0949a17e-1c96-4184-b312-830c45b9835e",
+        "size": 393216,
+        "name": "elf",
+        "confidence": 128,
+        "description": "ELF binary, 32-bit executable, ARM for System-V (Unix), little endian",
+        "always_display": false,
+        "extraction_declined": false
+      },
+      {
+        "offset": 393216,
+        "id": "8af2e4ee-9d41-4a63-849b-d5d76e77f859",
+        "size": 589824,
+        "name": "elf",
+        "confidence": 128,
+        "description": "ELF binary, 32-bit executable, ARM for System-V (Unix), little endian",
+        "always_display": false,
+        "extraction_declined": false
+      },
+      {
+        "offset": 983040,
+        "id": "1228a672-1812-421f-b3ae-cb09963403b5",
+        "size": 7405568,
+        "name": "elf",
+        "confidence": 128,
+        "description": "ELF binary, 32-bit shared object, ARM for System-V (Unix), little endian",
+        "always_display": false,
+        "extraction_declined": false
+      },
+      {
+        "offset": 1422840,
+        "id": "59489f64-eb4c-41ce-aac7-5c0e2970d40e",
+        "size": 16,
+        "name": "crc32",
+        "confidence": 0,
+        "description": "CRC32 polynomial table, little endian",
+        "always_display": false,
+        "extraction_declined": false
+      },
+      {
+        "offset": 1424624,
+        "id": "9f521d8c-0a98-4d97-8c00-99487c74b0e6",
+        "size": 16,
+        "name": "crc32",
+        "confidence": 0,
+        "description": "CRC32 polynomial table, little endian",
+        "always_display": false,
+        "extraction_declined": false
+      }
+    ],
+    "extractions": {}
+  }
+}
+]
